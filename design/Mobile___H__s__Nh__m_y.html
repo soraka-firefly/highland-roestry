@@ -1,0 +1,337 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile — Hồ sơ Nhà máy | Highland Roastery Trade</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="96c67eeabc4f970a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'basalt-roast': '#9A4A2E',
+        'on-basalt-roast': '#FFFFFF',
+        'espresso-black': '#241C18',
+        'on-espresso-black': '#F5EFE6',
+        'pine-green': '#2C4234',
+        'on-pine-green': '#FFFFFF',
+        'craft-paper': '#F5EFE6',
+        'on-craft-paper': '#241C18',
+        'primary': '#9A4A2E',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#FFD3C6',
+        'on-primary-container': '#5B1B03',
+        'secondary': '#2C4234',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#CFE9D5',
+        'on-secondary-container': '#1F3528',
+        'tertiary': '#783117',
+        'on-tertiary': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'success': '#2C4234',
+        'on-success': '#FFFFFF',
+        'warning': '#7A5900',
+        'on-warning': '#FFFFFF',
+        'background': '#FFFFFF',
+        'on-background': '#241C18',
+        'surface': '#FFFFFF',
+        'surface-dim': '#EFE7DC',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FBF8F4',
+        'surface-container': '#F5EFE6',
+        'surface-container-high': '#EFE7DC',
+        'surface-container-highest': '#E6DBD0',
+        'on-surface': '#241C18',
+        'on-surface-variant': '#55433D',
+        'outline': '#7A6A63',
+        'outline-variant': '#DBC1B9',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Oswald"', 'sans-serif'],
+        'headline': ['"Oswald"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '84px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['48px', { lineHeight: '64px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '48px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '34px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Mobile Sticky Header -->
+    <header class="sticky top-0 z-40 bg-surface text-on-surface border-b border-outline-variant">
+      <div class="px-4 h-16 flex items-center justify-between gap-2">
+        <a href="../home-mobile/HomeMobile.html" class="flex items-center shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrATfz9_BEHVOs_WlmxAMmgwk5ZO6CVR7Hz0Gytq0Mp2DC3cGpBzVPyegSSO-UHi10hJIXeAvqmdTYJ18KxQWAmbB2DVsH2CC17jP_qfb1390beWEIvE6dzkN9CB6SZFLV1wNn30TGrdaJo-ymSI7ZkNuDJXL_1BBaMbQc51uOX3kxORqkthPQWw_WQoycQY6RbxRSFaL_rSVE-hlq7OcnF91dpfOuG8xehxdPxKJivxuCvxbJU" alt="Highland Roastery Trade" class="h-12 w-auto object-contain" data-stitch-original-src="99d1f0d3c51c65e3===../../images/brand_logo.jpg">
+        </a>
+        <div class="flex items-center gap-2">
+          <div class="inline-flex items-center rounded-sm bg-surface-container-low border border-outline-variant p-0.5 font-mono text-mono-sm" role="group" aria-label="Chọn ngôn ngữ">
+            <button type="button" data-lang-btn="vi" onclick="setLanguage(&#39;vi&#39;)" class="px-2 py-0.5 rounded-sm bg-basalt-roast text-on-basalt-roast">VI</button>
+            <button type="button" data-lang-btn="en" onclick="setLanguage(&#39;en&#39;)" class="px-2 py-0.5 rounded-sm text-on-surface-variant">EN</button>
+          </div>
+          <a href="../sample-cart-mobile/SampleBoxMobile.html" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-sm bg-surface-container-low text-on-surface border border-outline-variant">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">inventory_2</span>
+            <span class="inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-basalt-roast text-on-basalt-roast font-label text-label-sm tabular-nums">3</span>
+          </a>
+          <button type="button" onclick="toggleMobileMenu()" aria-label="Mở menu" class="w-9 h-9 inline-flex items-center justify-center rounded-sm bg-surface-container-low border border-outline-variant text-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" class="hidden border-t border-outline-variant bg-surface px-4 py-3 flex flex-col gap-2" aria-label="Menu di động">
+        <a href="../home-mobile/HomeMobile.html" data-i18n="nav_origins" class="py-2 font-label text-label-lg uppercase tracking-wider text-on-surface border-b border-outline-variant">Vùng trồng &amp; Lô hàng</a>
+        <a href="../product-detail-mobile/B2BProductDetailMobile.html" data-i18n="nav_spec" class="py-2 font-label text-label-lg uppercase tracking-wider text-on-surface border-b border-outline-variant">Thông số B2B</a>
+        <a href="../factory-profile-mobile/FactoryProfileMobile.html" data-i18n="nav_factory" class="py-2 font-label text-label-lg uppercase tracking-wider text-primary border-b border-outline-variant">Nhà máy &amp; QC</a>
+        <a href="../sample-cart-mobile/SampleBoxMobile.html" data-i18n="nav_sample_box" class="py-2 font-label text-label-lg uppercase tracking-wider text-on-surface border-b border-outline-variant">Giỏ mẫu (3)</a>
+        <a href="../contact-mobile/ContactExportMobile.html" data-i18n="nav_contact" class="py-2 font-label text-label-lg uppercase tracking-wider text-on-surface">Liên hệ Xuất khẩu</a>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Mobile Full-Width-Background Factory Hero -->
+      <section class="relative overflow-hidden border-b border-outline-variant bg-black text-white">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_VCCkRlyAtGcgsLktMjaDSLXRy6PjyeD3gL-PogPPxGd4CHw4aa6PFZIRqRDTchmxe_B_x-f8n9jvDyQItyv2otAV-JS1otzuvMMZ9YkGGCY0kf18wOBgxEnZc6lgiqHSBY-HW8BBw4KSs2eQHcjB-3LyQ9rHrPWc37u7z2tpt6LPvVcAP7B4pOvfermKLmsOD_C5yJ-XeMvgQoHX3U0Q-CctHZwvYgNx9_5Y-gS02h0MqNbH-Bdvx-qaMBWmZg" alt="Nhà máy bắn màu quang học Highland Roastery Trade" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="ac70d9ceea54388d===../../images/factory_sorting_line.jpg">
+        <div class="absolute inset-0 bg-gradient-to-b from-black/75 via-black/65 to-black/80" aria-hidden="true"></div>
+
+        <div class="relative z-10 px-4 py-10 flex flex-col gap-5">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-1 rounded-sm bg-pine-green text-on-pine-green font-label text-label-sm uppercase">ISO 22000 &amp; HACCP</span>
+            <span class="px-2 py-1 rounded-sm bg-black/60 font-mono text-mono-sm text-white">FDA #18492044120</span>
+          </div>
+          <h1 data-design-text-token="display-lg" data-i18n="fp_hero_title" class="font-display text-display-lg-mobile uppercase text-white text-balance">
+            Quy Mô, An Toàn Thực Phẩm &amp; Cung Ứng Quanh Năm
+          </h1>
+          <p data-i18n="fp_hero_desc" class="font-body text-body-md text-white">
+            Nhà máy Lâm Đồng &amp; Bình Dương đáp ứng chuẩn EU, Mỹ và Nhật Bản với nguồn cung truy xuất nguồn gốc, không lỗi quanh năm.
+          </p>
+          <a href="../contact-mobile/ContactExportMobile.html" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm bg-basalt-roast text-on-basalt-roast font-label text-label-lg uppercase">
+            <span data-i18n="fp_hero_cta">Đặt Lịch Khảo Sát Nhà Máy</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 4 Core Capacity Metrics (2x2 on Mobile) -->
+      <section class="px-4 py-6">
+        <div class="grid grid-cols-2 gap-3">
+          <div class="bg-surface-container-low border border-outline-variant rounded p-3.5 flex flex-col gap-1">
+            <span data-i18n="m1_label" class="font-label text-label-sm uppercase text-outline">Công suất/Năm</span>
+            <span data-i18n="m1_val" class="font-display text-headline-lg-mobile text-primary tabular-nums">12,000 Tấn</span>
+          </div>
+          <div class="bg-surface-container-low border border-outline-variant rounded p-3.5 flex flex-col gap-1">
+            <span data-i18n="m2_label" class="font-label text-label-sm uppercase text-outline">Kho kiểm ẩm</span>
+            <span class="font-display text-headline-lg-mobile text-on-surface tabular-nums">3,500 m²</span>
+          </div>
+          <div class="bg-surface-container-low border border-outline-variant rounded p-3.5 flex flex-col gap-1">
+            <span data-i18n="m3_label" class="font-label text-label-sm uppercase text-outline">Bắn màu Sortex</span>
+            <span class="font-display text-headline-lg-mobile text-on-surface tabular-nums">99.94%</span>
+          </div>
+          <div class="bg-surface-container-low border border-outline-variant rounded p-3.5 flex flex-col gap-1">
+            <span data-i18n="m4_label" class="font-label text-label-sm uppercase text-outline">Nông hộ liên kết</span>
+            <span class="font-display text-headline-lg-mobile text-on-surface tabular-nums">1,450+</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- QC Workflow & Lab Cards -->
+      <section class="px-4 pb-8 flex flex-col gap-6">
+        <div class="bg-surface-container-low border border-outline-variant rounded p-4 flex flex-col gap-4">
+          <div class="border-b border-outline-variant pb-3">
+            <span data-i18n="qc_eyebrow" class="font-label text-label-sm uppercase tracking-widest text-primary block mb-1">Quy Trình Kiểm Soát</span>
+            <h2 data-i18n="qc_title" class="font-headline text-headline-lg-mobile uppercase text-on-surface">Từ Thu Hái Đến Niêm Phong Container</h2>
+          </div>
+          <div class="flex flex-col divide-y divide-outline-variant">
+            <div class="py-3 flex items-start gap-3">
+              <span class="font-mono text-mono-md text-primary tabular-nums">01</span>
+              <div>
+                <h3 data-i18n="qc1_title" class="font-title text-title-md text-on-surface">Tuyển Chọn Quả Chín (&gt;95%)</h3>
+                <p data-i18n="qc1_desc" class="font-body text-body-md text-on-surface-variant">Kiểm tra độ đường Brix, xát ướt tuần hoàn không xả thải.</p>
+              </div>
+            </div>
+            <div class="py-3 flex items-start gap-3">
+              <span class="font-mono text-mono-md text-primary tabular-nums">02</span>
+              <div>
+                <h3 data-i18n="qc2_title" class="font-title text-title-md text-on-surface">Phơi Giàn Cao &amp; Nhà Kính</h3>
+                <p data-i18n="qc2_desc" class="font-body text-body-md text-on-surface-variant">Phơi chậm 14–24 ngày đạt độ ẩm chuẩn 11.5% (&lt;0.58 aw).</p>
+              </div>
+            </div>
+            <div class="py-3 flex items-start gap-3">
+              <span class="font-mono text-mono-md text-primary tabular-nums">03</span>
+              <div>
+                <h3 data-i18n="qc3_title" class="font-title text-title-md text-on-surface">Bắn Màu Quang Học Sortex</h3>
+                <p data-i18n="qc3_desc" class="font-body text-body-md text-on-surface-variant">Loại bỏ hạt lỗi, tạp chất trước khi phân sàng S16/S18.</p>
+              </div>
+            </div>
+            <div class="py-3 flex items-start gap-3">
+              <span class="font-mono text-mono-md text-primary tabular-nums">04</span>
+              <div>
+                <h3 data-i18n="qc4_title" class="font-title text-title-md text-on-surface">Thử Nếm Q-Grader &amp; PSS</h3>
+                <p data-i18n="qc4_desc" class="font-body text-body-md text-on-surface-variant">Rang mẫu Probat &amp; thử nếm SCA/CQI cho từng lô 19.2 tấn.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded overflow-hidden border border-outline-variant bg-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAaEX_Cv5aSikxTI0FFwN8W5rqbHV0TVJyJp3LLgBnOWaXdRi4SSc-DaIc8Pbe-U8u6-DHSsGnJ8X5MKaq0j0z-5EXzBGEtRSqbdP0PG3vy3JTKYwZAtab2572mIcY-SQT_gbQDIOlQHVHauBUa12KTExzWpbY6sFHXVJQJ6px3X9fgbsgRXH3gERW9WF0N19C6Lc-uWLbRcEEUTF571Ng9i2cAwPAx1wd4HF4b8YykmqBPP5SKVEDR9g" alt="Phòng thử nếm Q-Grader" class="w-full h-44 object-cover" data-stitch-original-src="5bd88c2da9d7e465===../../images/cupping_lab_qc.jpg">
+          <div class="p-4 flex flex-col gap-1.5">
+            <span data-i18n="lab_eyebrow" class="font-label text-label-sm uppercase text-primary">Phòng Lab Q-Grader</span>
+            <h3 data-i18n="lab_title" class="font-headline text-headline-md uppercase text-on-surface">3 Chuyên Gia Q-Arabica &amp; Q-Robusta</h3>
+            <p data-i18n="lab_desc" class="font-body text-body-md text-on-surface-variant">Gửi mẫu thử qua DHL Express trong 48 giờ.</p>
+          </div>
+        </div>
+
+        <div class="rounded overflow-hidden border border-outline-variant bg-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqot2V6YnL-QGO7GpLVnTw5pgmCOaq7--vYvPk-PlED-6Yg9h0l-UFHVdSZSlmDmO0CtrtxJBxMwIfxizKSilg95p8ySMkSlV8h4n2eNYf2La8-c2ni3dD5SSn4bjPVmOhsIQIRfx7SM4sRH99I8zF9nDgdAOK-43tI-6YKvZWaHtXsr2hFte8xvJCOb0OZ1vsZHWq81q7WbvugCzGacBEit1k3dwubEeAzBV3Gy3v_3fzWelgQW5QGkKF" alt="Bao đay xuất khẩu 60kg lót túi GrainPro" class="w-full h-44 object-cover" data-stitch-original-src="51a66302f6c39d2f===../../images/jute_export_bags.jpg">
+          <div class="p-4 flex flex-col gap-1.5">
+            <span data-i18n="pack_eyebrow" class="font-label text-label-sm uppercase text-secondary">Đóng Gói Xuất Khẩu</span>
+            <h3 data-i18n="pack_card_title" class="font-headline text-headline-md uppercase text-on-surface">GrainPro + Bao Đay 60kg / Big Bag</h3>
+            <p data-i18n="pack_card_desc" class="font-body text-body-md text-on-surface-variant">Giữ trọn độ tươi của hạt nhân xanh suốt 35 ngày đi biển.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications Craft Paper Band -->
+      <section class="bg-craft-paper text-on-craft-paper border-y border-outline-variant px-4 py-8 flex flex-col gap-4">
+        <div>
+          <span data-i18n="cert_eyebrow" class="font-label text-label-sm uppercase tracking-widest text-basalt-roast block mb-1">Chứng Nhận Quốc Tế</span>
+          <h2 data-i18n="cert_title" class="font-headline text-headline-lg-mobile uppercase text-on-craft-paper">Tiêu Chuẩn Tuân Thủ Xuất Khẩu</h2>
+        </div>
+        <div class="grid grid-cols-1 gap-3">
+          <div class="p-4 rounded bg-surface-container-low text-on-surface flex flex-col gap-1">
+            <span class="font-mono text-mono-md text-primary">ISO 22000:2018 &amp; HACCP</span>
+            <span data-i18n="c1_desc" class="font-body text-body-md text-on-surface-variant">Đánh giá SGS hàng năm, kiểm soát OTA &amp; dư lượng thuốc BVTV.</span>
+          </div>
+          <div class="p-4 rounded bg-pine-green text-on-pine-green flex flex-col gap-1">
+            <span class="font-mono text-mono-md text-craft-paper">EUDR / 4C — GPS</span>
+            <span data-i18n="c3_desc" class="font-body text-body-md text-on-pine-green">Dữ liệu đa giác (Polygon) không phá rừng cho từng lô vườn.</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-espresso-black text-on-espresso-black border-t border-outline-variant px-4 py-8 flex flex-col gap-4">
+      <div class="bg-surface px-3 py-1.5 rounded-sm self-start">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrATfz9_BEHVOs_WlmxAMmgwk5ZO6CVR7Hz0Gytq0Mp2DC3cGpBzVPyegSSO-UHi10hJIXeAvqmdTYJ18KxQWAmbB2DVsH2CC17jP_qfb1390beWEIvE6dzkN9CB6SZFLV1wNn30TGrdaJo-ymSI7ZkNuDJXL_1BBaMbQc51uOX3kxORqkthPQWw_WQoycQY6RbxRSFaL_rSVE-hlq7OcnF91dpfOuG8xehxdPxKJivxuCvxbJU" alt="Highland Roastery Trade" class="h-12 w-auto object-contain" data-stitch-original-src="99d1f0d3c51c65e3===../../images/brand_logo.jpg">
+      </div>
+      <span class="font-mono text-mono-sm text-craft-paper">trade@highlandroastery.vn • +84 28 3829 4410</span>
+    </footer>
+  </div>
+
+  <script>
+    function toggleMobileMenu() { document.getElementById("mobile-nav")?.classList.toggle("hidden"); }
+    const I18N = {
+      vi: {
+        nav_origins: "Vùng trồng & Lô hàng", nav_spec: "Thông số B2B", nav_factory: "Nhà máy & QC", nav_sample_box: "Giỏ mẫu (3)", nav_contact: "Liên hệ Xuất khẩu",
+        fp_hero_title: "Quy Mô, An Toàn Thực Phẩm & Cung Ứng Quanh Năm",
+        fp_hero_desc: "Nhà máy Lâm Đồng & Bình Dương đáp ứng chuẩn EU, Mỹ và Nhật Bản với nguồn cung truy xuất nguồn gốc, không lỗi quanh năm.",
+        fp_hero_cta: "Đặt Lịch Khảo Sát Nhà Máy",
+        m1_label: "Công suất/Năm", m1_val: "12,000 Tấn", m2_label: "Kho kiểm ẩm", m3_label: "Bắn màu Sortex", m4_label: "Nông hộ liên kết",
+        qc_eyebrow: "Quy Trình Kiểm Soát", qc_title: "Từ Thu Hái Đến Niêm Phong Container",
+        qc1_title: "Tuyển Chọn Quả Chín (>95%)", qc1_desc: "Kiểm tra độ đường Brix, xát ướt tuần hoàn không xả thải.",
+        qc2_title: "Phơi Giàn Cao & Nhà Kính", qc2_desc: "Phơi chậm 14–24 ngày đạt độ ẩm chuẩn 11.5% (<0.58 aw).",
+        qc3_title: "Bắn Màu Quang Học Sortex", qc3_desc: "Loại bỏ hạt lỗi, tạp chất trước khi phân sàng S16/S18.",
+        qc4_title: "Thử Nếm Q-Grader & PSS", qc4_desc: "Rang mẫu Probat & thử nếm SCA/CQI cho từng lô 19.2 tấn.",
+        lab_eyebrow: "Phòng Lab Q-Grader", lab_title: "3 Chuyên Gia Q-Arabica & Q-Robusta", lab_desc: "Gửi mẫu thử qua DHL Express trong 48 giờ.",
+        pack_eyebrow: "Đóng Gói Xuất Khẩu", pack_card_title: "GrainPro + Bao Đay 60kg / Big Bag", pack_card_desc: "Giữ trọn độ tươi của hạt nhân xanh suốt 35 ngày đi biển.",
+        cert_eyebrow: "Chứng Nhận Quốc Tế", cert_title: "Tiêu Chuẩn Tuân Thủ Xuất Khẩu",
+        c1_desc: "Đánh giá SGS hàng năm, kiểm soát OTA & dư lượng thuốc BVTV.", c3_desc: "Dữ liệu đa giác (Polygon) không phá rừng cho từng lô vườn."
+      },
+      en: {
+        nav_origins: "Origins & Lots", nav_spec: "B2B Lot Spec", nav_factory: "Factory & QC", nav_sample_box: "Sample Box (3)", nav_contact: "Contact Export",
+        fp_hero_title: "Scale, Food Safety & Year-Round Export Reliability",
+        fp_hero_desc: "Lam Dong & Binh Duong facilities meet strict EU, US, and Japanese standards with traceable, defect-free supply.",
+        fp_hero_cta: "Schedule Mill Audit",
+        m1_label: "Annual Capacity", m1_val: "12,000 MT", m2_label: "Climate Storage", m3_label: "Optical Sortex", m4_label: "Partner Farms",
+        qc_eyebrow: "Quality Control", qc_title: "From Cherry Intake To Container Seal",
+        qc1_title: "Ripe Cherry Selection (>95%)", qc1_desc: "Brix-tested, closed-loop mountain water eco-pulping.",
+        qc2_title: "Solar Greenhouse Drying", qc2_desc: "14–24 day slow drying down to 11.5% moisture (<0.58 aw).",
+        qc3_title: "Buhler Sortex Optical Sorting", qc3_desc: "Removes defective beans before screen grading (S16/S18).",
+        qc4_title: "Q-Grader Lab & PSS", qc4_desc: "Probat sample roasting & SCA/CQI cupping per 19.2 MT lot.",
+        lab_eyebrow: "In-House Q-Lab", lab_title: "3 Certified Q-Arabica & Q-Robusta Graders", lab_desc: "Pre-shipment samples dispatched via DHL within 48h.",
+        pack_eyebrow: "Export Packaging", pack_card_title: "GrainPro + 60kg Jute / Big Bag", pack_card_desc: "Moisture-sealed liners preserve freshness across 35-day ocean transits.",
+        cert_eyebrow: "International Compliance", cert_title: "Verified Export Standards",
+        c1_desc: "Annual third-party SGS audit covering OTA & pesticide screening.", c3_desc: "Deforestation-free GPS polygon data for every partner farm."
+      }
+    };
+    function setLanguage(lang) {
+      const dict = I18N[lang] || I18N.vi;
+      document.documentElement.lang = lang;
+      localStorage.setItem("hrt_lang", lang);
+      document.querySelectorAll("[data-i18n]").forEach(el => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key] !== undefined) el.textContent = dict[key];
+      });
+      document.querySelectorAll("[data-lang-btn]").forEach(btn => {
+        const isActive = btn.getAttribute("data-lang-btn") === lang;
+        btn.className = isActive ? "px-2 py-0.5 rounded-sm bg-basalt-roast text-on-basalt-roast" : "px-2 py-0.5 rounded-sm text-on-surface-variant";
+      });
+    }
+    document.addEventListener("DOMContentLoaded", () => {
+      if (localStorage.getItem("hrt_lang") === "en") setLanguage("en");
+    });
+  </script>
+
+
+</body></html>

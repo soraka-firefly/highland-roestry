@@ -1,0 +1,6 @@
+{
+  "name": "Highland Roastery Trade",
+  "description": "Direct B2B Vietnamese green coffee exporter platform featuring Fine Robusta and Specialty Arabica lots, technical specifications, factory QC capabilities, and B2B sample box dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
