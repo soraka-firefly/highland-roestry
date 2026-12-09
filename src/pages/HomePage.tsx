@@ -255,7 +255,7 @@ export function HomePage({ lang, onNavigate, onAddSample, sampleLotIds }: HomePa
       {/* Full-Width-Background Band: Factory & Quality Proof */}
       <section className="relative overflow-hidden border-y border-outline-variant bg-black text-white">
         <ResilientImage
-          src={IMAGES.factorySortingLine}
+          src="/assets/aistudio/H_t_c__ph__rang_trong_x__ng__m__p_54d509b3.png"
           alt={
             lang === 'vi'
               ? 'Dây chuyền bắn màu quang học Buhler Sortex và chế biến cà phê nhân xanh'

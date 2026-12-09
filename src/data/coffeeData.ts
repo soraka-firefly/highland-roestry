@@ -6,7 +6,7 @@ export const IMAGES = {
   brandLogo:
     'https://lh3.googleusercontent.com/aida/ALJJyrATfz9_BEHVOs_WlmxAMmgwk5ZO6CVR7Hz0Gytq0Mp2DC3cGpBzVPyegSSO-UHi10hJIXeAvqmdTYJ18KxQWAmbB2DVsH2CC17jP_qfb1390beWEIvE6dzkN9CB6SZFLV1wNn30TGrdaJo-ymSI7ZkNuDJXL_1BBaMbQc51uOX3kxORqkthPQWw_WQoycQY6RbxRSFaL_rSVE-hlq7OcnF91dpfOuG8xehxdPxKJivxuCvxbJU',
   heroDawnHills:
-    'https://lh3.googleusercontent.com/aida/ALJJyrB2AOZn_EITFJpfDnZs7UD3iEseNOAYjbpGVG8TPewkP1vRcGYgijQXnNtSLxfQpKG8SJF54f53hRQPDrLDe1fszaMmToMzyIXn3DbcAkqON0ziON-C6LZHVy73JSG6myGfMHh3fPqbik9LOhT2bMWO44URMpq-E20DBSDDQgmDAoj8VpK5GqchJuIWsRblVvOFryOaGTE8fzELWchYMbQTqSLPOFZ6m1v6jNBSjXrqof6KGQZbRRsB7yg',
+    '/assets/aistudio/B_nh_minh_tr_n___i_c__ph__m__s__ng_8701a0c4.png',
   factorySortingLine:
     'https://lh3.googleusercontent.com/aida/ALJJyrC_VCCkRlyAtGcgsLktMjaDSLXRy6PjyeD3gL-PogPPxGd4CHw4aa6PFZIRqRDTchmxe_B_x-f8n9jvDyQItyv2otAV-JS1otzuvMMZ9YkGGCY0kf18wOBgxEnZc6lgiqHSBY-HW8BBw4KSs2eQHcjB-3LyQ9rHrPWc37u7z2tpt6LPvVcAP7B4pOvfermKLmsOD_C5yJ-XeMvgQoHX3U0Q-CctHZwvYgNx9_5Y-gS02h0MqNbH-Bdvx-qaMBWmZg',
   greenCoffeeBeans:
